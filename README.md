@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-01 by European Commission (InforEuro) — 148 rates, first 60 shown. Updated 2026-12-02.</summary>
+<summary>Table as text: published 2026-12-01 by European Commission (InforEuro) — 151 rates, first 60 shown. Updated 2026-12-09.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
